@@ -6,3 +6,4 @@ Basic screen I/O
 Article display
 - do_article() in art.c – grep “normal line”
 - it seems to output characters one byte at a time :-/
+- to investigate: putsubstchar() in charsubst.c
