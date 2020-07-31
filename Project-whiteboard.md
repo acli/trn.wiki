@@ -13,13 +13,16 @@ The alternatives:
 
 Option | trn | tin | nn
 ------ | --- | --- |------------
-Build experience | antiquated and hard to understand | ok | broken (has to fix by hand)
-First impression of UX | ok, bearable | extremely annoying and hard to use¹ | ok, bearable
-MIME support | broken if not using NNTP² | works but very annoying/unhelpful¹ | ok, bearable
+Build experience | antiquated and hard to understand¹ | ok² | broken³ (has to fix by hand)
+First impression of UX | ok, bearable | extremely annoying and hard to use⁴ | ok, bearable
+MIME support | broken if not using NNTP⁵ | works but very annoying/unhelpful⁴ | ok, bearable
 Unicode support | broken³ | not sure because UX is too bad | completely broken
 Help system | inaccurate info, bad UI | |
-Configuration system | badly documented | | 
+Config files | badly documented | | 
 
-1. Randomly launches unwanted programs like the web browser, answering no often does an unwanted, unhelpful thing
-2. All multipart articles display as blank if reading from local news spool
+1. Perl-style interactive Configure
+2. GNU configure
+3. Weird CPP-based makefile template – it has a Linux option but errors out immediately
+4. Randomly launches unwanted programs like the web browser; answering _no_ often produces random, undesired effects (often the opposite of what you told it to do)
+5. All multipart articles display as blank if reading from local news spool
 3. Classic mojibake
