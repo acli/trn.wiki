@@ -4,5 +4,5 @@ Basic screen I/O
 - reposition cursor: s_goxy(x, y); 
 
 Article display
-- do_article() in art.c
+- do_article() in art.c – grep “normal line”
 - it seems to output characters one byte at a time :-/
