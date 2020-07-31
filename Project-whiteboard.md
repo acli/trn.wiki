@@ -16,7 +16,7 @@ Option | trn | tin | nn
 Build experience | antiquated and hard to understand¹ | ok² | broken³ (has to fix by hand)
 First impression of UX | ok, bearable | extremely annoying and hard to use⁴ | ok, bearable
 MIME support | broken if not using NNTP⁵ | works but very annoying/unhelpful⁴ | ok, bearable
-Unicode support | broken³ | not sure because UX is too bad | completely broken
+Unicode support | broken³ | not sure because UX is too bad | completely broken⁷
 Help system | inaccurate info, bad UI | |
 Config files | badly documented | | 
 
@@ -25,4 +25,5 @@ Config files | badly documented | |
 3. Weird CPP-based makefile template – it has a Linux option but errors out immediately
 4. Randomly launches unwanted programs like the web browser; answering _no_ often produces random, undesired effects (often the opposite of what you told it to do)
 5. All multipart articles display as blank if reading from local news spool
-3. Classic mojibake
+6. Classic mojibake; often a few characters display correctly but the rest is garbage
+7. Worse than mojibake, it treats everything outside the ASCII printable range as control codes so everything (except ASCII) looks like garbage
