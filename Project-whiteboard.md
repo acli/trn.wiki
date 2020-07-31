@@ -22,7 +22,7 @@ Config files | badly documented | |
 
 1. Perl-style interactive Configure
 2. GNU configure
-3. Weird CPP-based makefile template – it has a Linux option but errors out immediately
+3. Weird CPP-based makefile template – it has a Linux option but errors out immediately because the CPP templating was done wrong
 4. Randomly launches unwanted programs like the web browser; answering _no_ often produces random, undesired effects (often the opposite of what you told it to do)
 5. All multipart articles display as blank if reading from local news spool
 6. Classic mojibake; often a few characters display correctly but the rest is garbage
