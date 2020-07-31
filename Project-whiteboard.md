@@ -1,3 +1,7 @@
+The obvious issue:
+* The [project on sourceforge](https://sourceforge.net/projects/trn/) seems dead; the mailing list seems dead
+* The latest “test” release was from 10 years ago
+
 Random issues gleaned from a quick grep at the source code:
 * charset isn’t look at, at all
 * doesn’t mention unicode or utf so it probably has no knowledge of these
