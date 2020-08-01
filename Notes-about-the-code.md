@@ -3,6 +3,9 @@ Basic screen I/O
 - output goes to stdout with FLUSH macro: printf("foo\n") FLUSH;
 - reposition cursor: s_goxy(x, y); 
 
+Subject lines
+- by the time decode_header() gets to see anything all the \n's (vital for proper MIME decoding) are gone
+
 Article selector
 - article_selector() in rt-select.c
 - display_page() in rt-page.c
