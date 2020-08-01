@@ -13,3 +13,14 @@ Article display
 - do_article() in art.c – grep “normal line”
 - it seems to output characters one byte at a time :-/
 - to investigate: putsubstchar() in charsubst.c
+
+HTML decoding
+- mime.c
+- it’s really not decoding or parsing, just string replacement. Kind of like what w3c does but even more sloppy. We get garbage like this:
+
+     Breakpoint 1, tag_action (t=0x6e4c18 "", word=0x68cb20 <tagword> "img style=display: block; margi", opening_tag=1) at mime.c:1384
+     1384                if ((cp = find_attr(word, "alt")) != NULL) {
+     (gdb) p cp
+     $1 = 0x68cb23 <tagword+3> " style=display: block; margi"
+     (gdb) p word
+     $2 = 0x68cb20 <tagword> "img style=display: block; margi"
