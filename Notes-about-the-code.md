@@ -7,7 +7,7 @@ Article selector
 - article_selector() in rt-select.c
 - display_page() in rt-page.c
 - print_lines() is used for the help screen but not on the actual selection page
-- display_subject()? ← yes, this is it, grep for "%s%3d (it’s the else statement)
+- display_subject()? ← yes, this is it, grep for "%s%3d (it’s the else statement) → compress_from() in rt-util.c
 
 Article display
 - do_article() in art.c – grep “normal line”
