@@ -16,6 +16,8 @@ Article display
 - do_article() in art.c – grep “normal line”
 - it seems to output characters one byte at a time :-/
 - to investigate: putsubstchar() in charsubst.c
+- finish_tree()
+- art.c:233, p bufptr gives 0x0 so investigate readartbuf
 
 MIME decoding
 - mime_SetArticle (in mime.c) re-sets is_mime when content-transfer-encoding is 7bit or 8bit (e.g. CJK). I can’t see how this is justifiable given headers (esp. From and Subject) can still be QP-quoted
