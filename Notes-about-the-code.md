@@ -17,6 +17,9 @@ Article display
 - it seems to output characters one byte at a time :-/
 - to investigate: putsubstchar() in charsubst.c
 
+MIME decoding
+- mime_SetArticle (in mime.c) re-sets is_mime when content-transfer-encoding is 7bit or 8bit (e.g. CJK). I can’t see how this is justifiable given headers (esp. From and Subject) can still be QP-quoted
+
 HTML decoding
 - mime.c
 - it’s really not decoding or parsing, just string replacement. Kind of like what w3c does but even more sloppy. We get garbage like this:
