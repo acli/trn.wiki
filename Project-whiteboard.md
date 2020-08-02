@@ -13,7 +13,7 @@ The alternatives:
 
 Option | trn | tin | nn
 ------ | --- | --- |------------
-Build experience | antiquated and hard to understand¹ | ok² | broken³ (has to fix by hand)
+Build experience | antiquated and hard to understand¹ | ok² | broken³ (has to be fixed by hand)
 First impression of UX | ok, bearable | extremely annoying and hard to use⁴ | ok, bearable
 MIME support | broken if not using NNTP⁵ | works but very annoying/unhelpful⁴ | ok, bearable
 Unicode support | broken³ | not sure because UX is too bad | completely broken⁷
