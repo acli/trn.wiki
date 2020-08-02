@@ -35,6 +35,10 @@ HTML decoding
      (gdb) p word
      $2 = 0x68cb20 <tagword> "img style=display: block; margi"
 
+- most articles decode to some recognizable form, but some come out virtually blank, eg the stonehenge article
+- this failure appears to have something to do with either buffer size or trn’s line-oriented nature. when tags are jutted head to head with no intervening newlines, trn seems to be missing *a lot* of tags, probably because the tags got cut off by buffer boundaries so trn never sees the complete tags
+- trn removes double quotes somewhere in the code, so it’s not possible to detect alt="" or replace img tags with their alt texts
+
 Random notes
 - artsize = article size
 - check whether we’re using an NNTP server: if (datasrc->flags & DF_REMOTE)
