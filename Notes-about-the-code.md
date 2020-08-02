@@ -26,6 +26,8 @@ HTML decoding
 - mime.c
 - it’s really not decoding or parsing, just string replacement. Kind of like what w3c does but even more sloppy. We get garbage like this:
 
+.
+
      Breakpoint 1, tag_action (t=0x6e4c18 "", word=0x68cb20 <tagword> "img style=display: block; margi", opening_tag=1) at mime.c:1384
      1384                if ((cp = find_attr(word, "alt")) != NULL) {
      (gdb) p cp
@@ -46,9 +48,10 @@ Random notes
   - nntp: artbuf_seek=2657, artbuf_pos=13, extra_chars=0, artsize=-1
     - after a few c’s content started being displayed even though artsize continues to be -1
 
+.
 
-(gdb) n 1000
-Input caption text here. Use the block's Settings tab to change the caption position and set other styles.
+    (gdb) n 1000
+    Input caption text here. Use the block's Settings tab to change the caption position and set other styles.
 
     Breakpoint 1, qp_decodestring (t=0x6e4f0f "=\n", f=0x6e4f0f "=\n", in_header=0) at mime.c:845
     845                     f += 2;
