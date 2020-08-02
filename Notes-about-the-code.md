@@ -32,3 +32,38 @@ HTML decoding
      $1 = 0x68cb23 <tagword+3> " style=display: block; margi"
      (gdb) p word
      $2 = 0x68cb20 <tagword> "img style=display: block; margi"
+
+Random notes
+- artsize = article size
+- check whether we’re using an NNTP server: if (datasrc->flags & DF_REMOTE)
+- DF_REMOTE = 0x80
+- artsize < 0 can only happen when using NNTP server so the code often doesn’t do the bitmask check when artsize < 0 is checked
+
+- artio.c:349 not reached (o, o) through either local or nntp
+- break artio.c:457 ← first line inside if (read_something) in readartbuf()
+  - local: artbuf_seek=2709, artbuf_pos=0, extra_chars=0, artsize=77292, raw_artsize=77292, artbuf_seek (← tellart()) = 77292
+    - artsize becomes 2709
+  - nntp: artbuf_seek=2657, artbuf_pos=13, extra_chars=0, artsize=-1
+    - after a few c’s content started being displayed even though artsize continues to be -1
+
+
+(gdb) n 1000
+Input caption text here. Use the block's Settings tab to change the caption position and set other styles.
+
+    Breakpoint 1, qp_decodestring (t=0x6e4f0f "=\n", f=0x6e4f0f "=\n", in_header=0) at mime.c:845
+    845                     f += 2;
+    (gdb)
+    420                                 outpos += i;
+    (gdb) c
+    Continuing.
+    Input caption text hmmmmmmmere. Use the block's Settings tab to change the caption position and set other styles.
+    
+    
+    ** Title of Conservation eNews
+    ------------------------------------------------------------
+    
+    Breakpoint 1, qp_decodestring (t=0x6e4fdf "=\n", f=0x6e4fdf "=\n", in_header=0) at mime.c:845
+    845                     f += 2;
+    (gdb)
+
+- note the “hmmmmmmmere”. i might have stopped it from segfaulting but this is probably the reason it was trying to do a bcopy() with a negative size.
