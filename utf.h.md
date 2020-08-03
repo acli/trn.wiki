@@ -2,7 +2,7 @@
 are a newly written, unit-testable module created to implement logic related to UTF-8 handling.
 The interface should remain relatively stable even if other character sets are later supported.
 
-Unit tests for utf.c are in [tests/test_utf8.c](../../blob/master/tests/test_utf8.c).
+Unit tests for utf.c are in [tests/test_utf.c](../../blob/master/tests/test_utf.c).
 
 ## Rationale
 Trn was originally written on the assumption that all characters are one-byte ASCII.
@@ -44,10 +44,10 @@ Returns an int from 0 to 6.
 - returns: code point at start of s
 
 Returns the Unicode code point for the character at *s, as an unsigned long.
-Returns INVALID_CODE_POINT if s is NULL or if *s contains a bit pattern that’s invalid for UTF8.
+Returns INVALID_CODE_POINT if s is NULL or if *s contains a bit pattern that’s invalid for UTF-8.
 
-### insert_utf8_at
-- int insert_utf8_at(char *s, unsigned long c)
+### insert_unicode_at
+- int insert_unicode_at(char *s, unsigned long c)
 - s: buffer to modify
 - c: Unicode code point to insert
 - returns: number of bytes written
