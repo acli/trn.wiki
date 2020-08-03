@@ -3,18 +3,18 @@ utf.c/utf.h is a newly written, unit-testable unit created to implement logic re
 ## Exported functions
 
 ### at_norm_char(const char *s)
-Drop-in replacement for the AT_NORM_CHAR macro in util.h. Checks whether the (UTF-8) character at *s is a “normal” character (i.e., should not be replaced by a space). Returns 1 if the character at *s is “normal”, 0 if not.
+Drop-in replacement for the AT_NORM_CHAR macro in util.h. Checks whether the (potentially non-ASCII) character at *s is a “normal” character (i.e., should not be replaced by a space). Returns 1 if the character at *s is “normal”, 0 if not.
 
 This should be called through the AT_NORM_CHAR macro in util.h, which has been modified to use the at_norm_char() function.
 
 ### byte_length_at(const char *s)
-Determines how many bytes the (UTF-8) character at *s takes up. Returns an int from 0 to 6.
+Determines how many bytes the (potentially non-ASCII) character at *s takes up. Returns an int from 0 to 6.
 
 ### visual_width_at(const char *s)
-Determines how many character cells the (UTF-8) character at *s takes up on screen. Returns an int from 0 to 2.
+Determines how many character cells the (potentially non-ASCII) character at *s takes up on screen. Returns an int from 0 to 2.
 
 ### visual_length_of(const char *s)
-Determines how many character cells the (UTF-8) string at s takes up on screen, as an int. The byte equivalent is just strlen().
+Determines how many character cells the (potentially non-ASCII) string at s takes up on screen, as an int. The byte equivalent is just strlen().
 
 ### insert_utf8_at(char *s, unsigned long c)
 Inserts one UTF-8 character at the buffer pointed to by s, and returns an int representing the number of bytes written. Caller must ensure there is enough space for the worst-case of 6 bytes, plus 1 for the terminating '\0'. This is used for implementing numerical character references.
