@@ -68,6 +68,21 @@ then increments the pointer at *sp by the number of bytes the character takes up
 then returns the number of character cells the character takes up.
 This (e.g., w = put_char_adv(&s);) is intended as a not-quite-drop-in replacement for putchar(*s++).
 
+Example:
+
+<table>
+<tr><th>Old code<th>Unicode-safe equivalent
+<tr><td>
+putchar(*s);
+<td>
+i += put_char_adv(&s) - 1;
+s--;
+</table>
+
+Note: The existing code often assumes counters and pointers are always incremented by one.
+Until these assumptions are completely rooted out,
+it is necessary to resort to kludges like the s-- in the example.
+
 ### visual_length_of
 - int visual_length_of(const char *s)
 
