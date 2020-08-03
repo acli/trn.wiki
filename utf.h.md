@@ -5,6 +5,8 @@ utf.c/utf.h is a newly written, unit-testable unit created to implement logic re
 ### at_norm_char(const char *s)
 Drop-in replacement for the AT_NORM_CHAR macro in util.h. Checks whether the (UTF8) character at *s is a “normal” character (i.e., should not be replaced by a space). Returns 1 if the character at *s is “normal”, 0 if not.
 
+This should be called through the AT_NORM_CHAR macro in util.h, which has been modified to use the at_norm_char() function.
+
 ### byte_length_at(const char *s)
 Determines how many bytes the (UTF8) character at *s takes up. Returns an int from 0 to 6.
 
