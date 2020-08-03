@@ -18,13 +18,9 @@ Returns an int from 0 to 6.
 
 (0 should only ever be returned if s is NULL; otherwise byte_length_at should return a value from 1 to 6.)
 
-### visual_width_at(const char *s)
-Determines how many character cells the (potentially non-ASCII) character at *s takes up on screen.
-Returns an int from 0 to 2.
-
-### visual_length_of(const char *s)
-Determines how many character cells the (potentially non-ASCII) string at s takes up on screen, as an int.
-The byte equivalent is just strlen().
+### code_point_at(const char *s)
+Returns the Unicode code point for the character at *s, as an unsigned long.
+Returns INVALID_CODE_POINT if s is NULL or if *s contains a bit pattern that’s invalid for UTF8.
 
 ### insert_utf8_at(char *s, unsigned long c)
 Inserts one UTF-8 character with code point c at the buffer pointed to by s;
@@ -33,15 +29,19 @@ Caller must ensure there is enough space for the worst-case of 6 bytes plus 1
 (6 for the character, 1 for the terminating '\0').
 This is used for implementing numerical character references.
 
-### code_point_at(const char *s)
-Returns the Unicode code point for the character at *s, as an unsigned long.
-Returns INVALID_CODE_POINT if s is NULL or if *s contains a bit pattern that’s invalid for UTF8.
-
 ### put_char_adv(char **sp)
 Displays one UTF-8 character at **sp,
 then increments the pointer at *sp by the number of bytes the character takes up,
 then returns the number of character cells the character takes up.
 This (e.g., w = put_char_adv(&s);) is intended as a not-quite-drop-in replacement for putchar(*s++).
+
+### visual_length_of(const char *s)
+Determines how many character cells the (potentially non-ASCII) string at s takes up on screen, as an int.
+The byte equivalent is just strlen().
+
+### visual_width_at(const char *s)
+Determines how many character cells the (potentially non-ASCII) character at *s takes up on screen.
+Returns an int from 0 to 2.
 
 ## Exported constants
 ### INVALID_CODE_POINT
