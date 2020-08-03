@@ -25,8 +25,8 @@ Checks whether the (potentially non-ASCII) character at *s is a “normal” cha
 (i.e., should not be replaced by a space).
 Returns 1 if the character at *s is “normal”, 0 if not.
 
-This should be called through the AT_NORM_CHAR macro in util.h,
-which has been modified to use the at_norm_char() function.
+This should be called through either the AT_NORM_CHAR or AT_GREY_SPACE macros in util.h,
+which have been modified to use the at_norm_char() function.
 
 ### byte_length_at
 - int byte_length_at(const char *s)
