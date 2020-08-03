@@ -21,11 +21,11 @@ Inserts one UTF8 character at the buffer pointed to by s. Caller must ensure the
 Returns the Unicode code point for the character at *s. Returns the Unicode code point as an unsigned long, or INVALID_CODE_POINT if s is NULL or if *s contains a bit pattern that’s invalid for UTF8.
 
 ### put_char_adv(char **sp)
-Displays one UTF8 character at **sp, then increments the pointer sp by the number of bytes the character takes up. Returns the the of character cells the character takes up.
+Displays one UTF8 character at **sp, then increments the pointer sp by the number of bytes the character takes up. Returns the number of character cells the character takes up.
 
 ## Exported constants
 ### INVALID_CODE_POINT
 An all-1 bit pattern representing an invalid code point.
 
 ## Unit tests
-All functions in utf8.c have unit tests in tests/test_utf8.c although the test cases are probably not comprehensive enough.
+All functions in utf.c have unit tests in tests/test_utf8.c although the test cases are probably not comprehensive enough.
