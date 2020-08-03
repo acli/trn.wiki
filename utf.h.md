@@ -1,6 +1,8 @@
 utf.c/utf.h is a newly written, unit-testable unit created to implement logic related to UTF-8 handling.
 The interface should remain relatively stable even if other character sets are later supported.
 
+Unit tests for utf.c have unit tests are in tests/test_utf8.c.
+
 ## Exported functions
 
 ### at_norm_char(const char *s)
@@ -46,7 +48,3 @@ Returns an int from 0 to 2.
 ## Exported constants
 ### INVALID_CODE_POINT
 An all-1 bit pattern representing an invalid code point.
-
-## Unit tests
-All functions in utf.c have unit tests in tests/test_utf8.c
-although the test cases are probably not comprehensive enough.
