@@ -1,33 +1,52 @@
-utf.c/utf.h is a newly written, unit-testable unit created to implement logic related to UTF-8 handling. The interface should remain relatively stable even if other character sets are later supported.
+utf.c/utf.h is a newly written, unit-testable unit created to implement logic related to UTF-8 handling.
+The interface should remain relatively stable even if other character sets are later supported.
 
 ## Exported functions
 
 ### at_norm_char(const char *s)
-Drop-in replacement for the AT_NORM_CHAR macro in util.h. Checks whether the (potentially non-ASCII) character at *s is a “normal” character (i.e., should not be replaced by a space). Returns 1 if the character at *s is “normal”, 0 if not.
+Drop-in replacement for the AT_NORM_CHAR macro in util.h.
+Checks whether the (potentially non-ASCII) character at *s is a “normal” character
+(i.e., should not be replaced by a space).
+Returns 1 if the character at *s is “normal”, 0 if not.
 
-This should be called through the AT_NORM_CHAR macro in util.h, which has been modified to use the at_norm_char() function.
+This should be called through the AT_NORM_CHAR macro in util.h,
+which has been modified to use the at_norm_char() function.
 
 ### byte_length_at(const char *s)
-Determines how many bytes the (potentially non-ASCII) character at *s takes up. Returns an int from 0 to 6.
+Determines how many bytes the (potentially non-ASCII) character at *s takes up.
+Returns an int from 0 to 6.
+
+(0 should only ever be returned if s is NULL; otherwise byte_length_at should return a value from 1 to 6.)
 
 ### visual_width_at(const char *s)
-Determines how many character cells the (potentially non-ASCII) character at *s takes up on screen. Returns an int from 0 to 2.
+Determines how many character cells the (potentially non-ASCII) character at *s takes up on screen.
+Returns an int from 0 to 2.
 
 ### visual_length_of(const char *s)
-Determines how many character cells the (potentially non-ASCII) string at s takes up on screen, as an int. The byte equivalent is just strlen().
+Determines how many character cells the (potentially non-ASCII) string at s takes up on screen, as an int.
+The byte equivalent is just strlen().
 
 ### insert_utf8_at(char *s, unsigned long c)
-Inserts one UTF-8 character at the buffer pointed to by s, and returns an int representing the number of bytes written. Caller must ensure there is enough space for the worst-case of 6 bytes, plus 1 for the terminating '\0'. This is used for implementing numerical character references.
+Inserts one UTF-8 character with code point c at the buffer pointed to by s;
+returns an int representing the number of bytes written.
+Caller must ensure there is enough space for the worst-case of 6 bytes plus 1
+(6 for the character, 1 for the terminating '\0').
+This is used for implementing numerical character references.
 
 ### code_point_at(const char *s)
-Returns the Unicode code point for the character at *s, as an unsigned long. Returns INVALID_CODE_POINT if s is NULL or if *s contains a bit pattern that’s invalid for UTF8.
+Returns the Unicode code point for the character at *s, as an unsigned long.
+Returns INVALID_CODE_POINT if s is NULL or if *s contains a bit pattern that’s invalid for UTF8.
 
 ### put_char_adv(char **sp)
-Displays one UTF-8 character at **sp, then increments the pointer at *sp by the number of bytes the character takes up, then returns the number of character cells the character takes up. This is intended as a not-quite-drop-in replacement for putchar().
+Displays one UTF-8 character at **sp,
+then increments the pointer at *sp by the number of bytes the character takes up,
+then returns the number of character cells the character takes up.
+This is intended as a not-quite-drop-in replacement for putchar(*s++).
 
 ## Exported constants
 ### INVALID_CODE_POINT
 An all-1 bit pattern representing an invalid code point.
 
 ## Unit tests
-All functions in utf.c have unit tests in tests/test_utf8.c although the test cases are probably not comprehensive enough.
+All functions in utf.c have unit tests in tests/test_utf8.c
+although the test cases are probably not comprehensive enough.
