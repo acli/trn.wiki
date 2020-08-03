@@ -2,6 +2,8 @@
 
 This is still a work-in-progress but I’m already using it to read.
 
+Note that this patched version currently supports *only* UTF-8. Other character sets like ISO8859-1/15 are not yet supported so you will run into problems reading some articles in, for example, fr.*.
+
 <figure>
 [[/images/Screenshot_2020-08-01_04-24-28.png|Screen shot showing UTF-8 is working in the article selector]]
 <figcaption>
