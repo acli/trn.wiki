@@ -41,7 +41,7 @@ Returns INVALID_CODE_POINT if s is NULL or if *s contains a bit pattern that’s
 Displays one UTF-8 character at **sp,
 then increments the pointer at *sp by the number of bytes the character takes up,
 then returns the number of character cells the character takes up.
-This is intended as a not-quite-drop-in replacement for putchar(*s++).
+This (e.g., w = put_char_adv(&s);) is intended as a not-quite-drop-in replacement for putchar(*s++).
 
 ## Exported constants
 ### INVALID_CODE_POINT
