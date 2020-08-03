@@ -15,7 +15,11 @@ and therefore new functions need to be written.
 
 ## Exported functions
 
-### at_norm_char(const char *s)
+### at_norm_char
+- bool (const char *s)
+- s: string to check
+- returns: whether the character at *s should not be replaced by a space
+
 Drop-in replacement for the AT_NORM_CHAR macro in util.h.
 Checks whether the (potentially non-ASCII) character at *s is a “normal” character
 (i.e., should not be replaced by a space).
@@ -24,34 +28,55 @@ Returns 1 if the character at *s is “normal”, 0 if not.
 This should be called through the AT_NORM_CHAR macro in util.h,
 which has been modified to use the at_norm_char() function.
 
-### byte_length_at(const char *s)
+### byte_length_at
+- int byte_length_at(const char *s)
+- s: string to check
+- returns: number of bytes taken up by the character at *s
+
 Determines how many bytes the (potentially non-ASCII) character at *s takes up.
 Returns an int from 0 to 6.
 
 (0 should only ever be returned if s is NULL; otherwise byte_length_at should return a value from 1 to 6.)
 
-### code_point_at(const char *s)
+### code_point_at
+- unsigned long code_point_at(const char *s)
+- s: string to check
+- returns: code point at start of s
+
 Returns the Unicode code point for the character at *s, as an unsigned long.
 Returns INVALID_CODE_POINT if s is NULL or if *s contains a bit pattern that’s invalid for UTF8.
 
-### insert_utf8_at(char *s, unsigned long c)
+### insert_utf8_at
+- int insert_utf8_at(char *s, unsigned long c)
+- s: buffer to modify
+- c: Unicode code point to insert
+- returns: number of bytes written
+
 Inserts one UTF-8 character with code point c at the buffer pointed to by s;
 returns an int representing the number of bytes written.
 Caller must ensure there is enough space for the worst-case of 6 bytes plus 1
 (6 for the character, 1 for the terminating '\0').
 This is used for implementing numerical character references.
 
-### put_char_adv(char **sp)
+### put_char_adv
+- int put_char_adv(char **sp)
+- sp: pointer to string to output
+- returns: number of bytes written
+
 Displays one UTF-8 character at **sp,
 then increments the pointer at *sp by the number of bytes the character takes up,
 then returns the number of character cells the character takes up.
 This (e.g., w = put_char_adv(&s);) is intended as a not-quite-drop-in replacement for putchar(*s++).
 
-### visual_length_of(const char *s)
+### visual_length_of
+- int visual_length_of(const char *s)
+
 Determines how many character cells the (potentially non-ASCII) string at s takes up on screen, as an int.
 The byte equivalent is just strlen().
 
-### visual_width_at(const char *s)
+### visual_width_at
+- int visual_width_at(const char *s)
+
 Determines how many character cells the (potentially non-ASCII) character at *s takes up on screen.
 Returns an int from 0 to 2.
 
