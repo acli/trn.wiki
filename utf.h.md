@@ -1,7 +1,8 @@
-utf.c/utf.h is a newly written, unit-testable unit created to implement logic related to UTF-8 handling.
+[utf.c](../../blob/master/utf.c) and [utf.h](../../blob/master/utf.h)
+are a newly written, unit-testable module created to implement logic related to UTF-8 handling.
 The interface should remain relatively stable even if other character sets are later supported.
 
-Unit tests for utf.c have unit tests are in tests/test_utf8.c.
+Unit tests for utf.c have unit tests are in [tests/test_utf8.c](../../blob/master/tests/test_utf8.c).
 
 ## Exported functions
 
