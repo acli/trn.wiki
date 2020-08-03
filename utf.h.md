@@ -1,8 +1,8 @@
-[utf.c](../../blob/master/utf.c) and [utf.h](../../blob/master/utf.h)
+[utf.c](../blob/master/utf.c) and [utf.h](../blob/master/utf.h)
 are a newly written, unit-testable module created to implement logic related to UTF-8 handling.
 The interface should remain relatively stable even if other character sets are later supported.
 
-Unit tests for utf.c are in [tests/test_utf.c](../../blob/master/tests/test_utf.c).
+Unit tests for utf.c are in [tests/test_utf.c](../blob/master/tests/test_utf.c).
 
 ## Rationale
 Trn was originally written on the assumption that all characters are one-byte ASCII.
