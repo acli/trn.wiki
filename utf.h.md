@@ -13,6 +13,14 @@ Because UTF-8 is variable-width (and because eventually we’ll need to support 
 the byte and pointer manipulations needed to correctly process UTF-8 don’t nicely fit into macros
 and therefore new functions need to be written.
 
+## Exported typedefs
+### CODE_POINT
+An unsigned long, to represent a Unicode code point
+
+## Exported constants
+### INVALID_CODE_POINT
+An all-1 bit pattern representing an invalid code point.
+
 ## Exported functions
 
 ### at_norm_char
@@ -39,7 +47,7 @@ Returns an int from 0 to 6.
 (0 should only ever be returned if s is NULL; otherwise byte_length_at should return a value from 1 to 6.)
 
 ### code_point_at
-- unsigned long code_point_at(const char *s)
+- CODE_POINT code_point_at(const char *s)
 - s: string to check
 - returns: code point at start of s
 
@@ -47,7 +55,7 @@ Returns the Unicode code point for the character at *s, as an unsigned long.
 Returns INVALID_CODE_POINT if s is NULL or if *s contains a bit pattern that’s invalid for UTF-8.
 
 ### insert_unicode_at
-- int insert_unicode_at(char *s, unsigned long c)
+- int insert_unicode_at(char *s, CODE_POINT c)
 - s: buffer to modify
 - c: Unicode code point to insert
 - returns: number of bytes written
@@ -98,7 +106,3 @@ The byte equivalent is just strlen().
 
 Determines how many character cells the (potentially non-ASCII) character at *s takes up on screen.
 Returns an int from 0 to 2.
-
-## Exported constants
-### INVALID_CODE_POINT
-An all-1 bit pattern representing an invalid code point.
