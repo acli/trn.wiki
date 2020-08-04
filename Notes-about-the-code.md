@@ -5,6 +5,7 @@ Basic screen I/O
 
 Subject lines
 - by the time decode_header() gets to see anything all the \n's (vital for proper MIME decoding) are gone
+- orig_line still has newlines when tree_puts() (in rt-wumpus.c) is called
 
 Article selector
 - article_selector() in rt-select.c
