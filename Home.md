@@ -8,6 +8,7 @@ Note that this patched version currently supports *only* UTF-8. Other character 
 [[/images/Screenshot_2020-08-04_02-59-21.png|Screen shot showing UTF-8 is working in the article selector]]
 <figcaption>
 ⯅ Article selector
+<p>
 </figcaption>
 </figure>
 
@@ -15,5 +16,6 @@ Note that this patched version currently supports *only* UTF-8. Other character 
 [[/images/Screenshot_2020-08-04_03-00-49.png|Screen shot showing UTF-8 is working in a text/plain post]]
 <figcaption>
 ⯅ Plain-text article
+<p>
 </figcaption>
 </figure>
