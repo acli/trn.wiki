@@ -59,14 +59,18 @@ Caller must ensure there is enough space for the worst-case of 6 bytes plus 1
 This is used for implementing numerical character references.
 
 ### put_char_adv
-- int put_char_adv(char **sp)
+- int put_char_adv(char **sp, int_bool outputok)
 - sp: pointer to string to output
-- returns: number of bytes written
+- outputok: whether to actually output anything
+- returns: number of bytes written (or would have written)
 
 Displays one UTF-8 character at **sp,
 then increments the pointer at *sp by the number of bytes the character takes up,
 then returns the number of character cells the character takes up.
-This (e.g., w = put_char_adv(&s);) is intended as a not-quite-drop-in replacement for putchar(*s++).
+If outputok is FALSE the character is not actually written to stdout.
+
+This (e.g., w = put_char_adv(&s);) is intended as a not-quite-drop-in replacement
+for both putchar(*s++) and i = putsubstchar(c, limit, outputok).
 
 Example:
 
@@ -75,7 +79,7 @@ Example:
 <tr><td>
 putchar(*s);
 <td>
-i += put_char_adv(&s) - 1;
+i += put_char_adv(&s, TRUE) - 1;
 s--;
 </table>
 
