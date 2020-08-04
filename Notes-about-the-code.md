@@ -4,8 +4,9 @@ Basic screen I/O
 - reposition cursor: s_goxy(x, y); 
 
 Subject lines
-- by the time decode_header() gets to see anything all the \n's (vital for proper MIME decoding) are gone
 - orig_line still has newlines when tree_puts() (in rt-wumpus.c) is called
+- after orig_line is transformed into line newlines are already lost
+   - decode_header() in cache.c
 
 Article selector
 - article_selector() in rt-select.c
