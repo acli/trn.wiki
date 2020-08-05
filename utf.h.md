@@ -18,41 +18,21 @@ and therefore new functions need to be written.
 An unsigned long, to represent a Unicode code point
 
 ## Exported constants
-### CHARSET_ASCII
-An int representing the US-ASCII character set.
 
-### CHARSET_ISO8859_1
-An int representing the ISO 8859-1 (Latin1) character set.
-
-### CHARSET_ISO8859_15
-An int representing the ISO 8859-15 (Latin9) character set.
-
-### CHARSET_UNKNOWN
-An int representing an unknown character set.
-
-### CHARSET_UTF8
-An int representing the UTF-8 character set.
-
-### CHARSET_WINDOWS_1252
-An int representing the Windows-1252 character set.
-
-### INVALID_CODE_POINT
-An all-1 bit pattern representing an invalid code point.
-
-### TAG_ASCII
-A short string representing the US-ASCII character set.
-
-### TAG_UTF8
-A short string representing the UTF-8 character set.
-
-### TAG_ISO8859_1
-A short string representing the Latin1 character set.
-
-### TAG_ISO8859_15
-A short string representing the Latin9 character set.
-
-### TAG_WINDOWS_1252
-A short string representing the Windos-1252 character set.
+| Constant | Use
+| -------- | ---
+| CHARSET_ASCII | An int representing the US-ASCII character set.
+| CHARSET_ISO8859_1 | An int representing the ISO 8859-1 (Latin1) character set.
+| CHARSET_ISO8859_15 | An int representing the ISO 8859-15 (Latin9) character set.
+| CHARSET_UNKNOWN | An int representing an unknown character set.
+| CHARSET_UTF8 | An int representing the UTF-8 character set.
+| CHARSET_WINDOWS_1252 | An int representing the Windows-1252 character set.
+| INVALID_CODE_POINT | An all-1 bit pattern representing an invalid code point.
+| TAG_ASCII | A short string representing the US-ASCII character set.
+| TAG_UTF8 | A short string representing the UTF-8 character set.
+| TAG_ISO8859_1 | A short string representing the Latin1 character set.
+| TAG_ISO8859_15 | A short string representing the Latin9 character set.
+| TAG_WINDOWS_1252 | A short string representing the Windos-1252 character set.
 
 ## Exported functions
 
