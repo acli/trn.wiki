@@ -91,7 +91,8 @@ Returns INVALID_CODE_POINT if s is NULL or if *s contains a bit pattern that’s
 - const char *input_charset_name();
 
 Returns a short label representing the currently active input character set.
-Used in current_charsubst() in charsubst.c.
+Used in current_charsubst() in charsubst.c to display the current conversion on screen
+and in decode_header() in cache.c to save system state.
 
 ### insert_unicode_at
 - int insert_unicode_at(char *s, CODE_POINT c)
@@ -109,7 +110,8 @@ This is used for implementing numerical character references.
 - const char *output_charset_name();
 
 Returns a short label representing the currently active output character set.
-Used in current_charsubst() in charsubst.c.
+Used in current_charsubst() in charsubst.c to display the current conversion on screen
+and in decode_header() in cache.c to save system state.
 
 ### put_char_adv
 - int put_char_adv(char **sp, bool_int outputok)
