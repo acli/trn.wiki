@@ -4,8 +4,8 @@ This is still a work-in-progress but I’m already using it to read
 some mailing lists (UTF-8, some in HTML)
 and some fr.* groups (mostly UTF-8, some ISO-8859-15, a little Windows-1252).
 
-Note that this patched version currently supports *only* UTF-8 output.
-Input in UTF-8, ISO-8859-1, ISO-8859-15, Windows-1252, and, of course, ASCII are supported.
+Note that this patched version supports *only* UTF-8 output.
+Input in UTF-8, ISO-8859-1, ISO-8859-15 and Windows-1252 are supported.
 The original “character set” conversions (TeX, ISO-8859-1-to-ASCII) have been disabled
 while UTF-8 support is being retrofitted.
 
