@@ -19,3 +19,11 @@ Note that this patched version currently supports *only* UTF-8. Other character 
 <p>
 </figcaption>
 </figure>
+
+<figure>
+[[/images/Screenshot_2020-08-04_17-47-31.png|Screen shot showing experimental support for conversion from ISO Latin1–class character sets to UTF-8]]
+<figcaption>
+⯅ Plain-text article
+<p>
+</figcaption>
+</figure>
