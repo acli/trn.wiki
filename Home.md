@@ -21,7 +21,7 @@ the code is still written in K&R C, with *no enums*.
 <figure>
 [[/images/Screenshot_2020-08-04_02-59-21.png|Screen shot showing UTF-8 is working in the article selector]]
 <figcaption>
-⯅ **Article selector**
+⯅ <strong>Article selector</strong>
 from a local newsgroup gated from number of mailing lists
 <p>
 </figcaption>
@@ -30,7 +30,7 @@ from a local newsgroup gated from number of mailing lists
 <figure>
 [[/images/Screenshot_2020-08-04_03-00-49.png|Screen shot showing UTF-8 is working in a text/plain post]]
 <figcaption>
-⯅ **Plain-text UTF-8 article**
+⯅ <strong>Plain-text UTF-8 article</strong>
 from W3C’s public-html-ig-zh mailing list
 <p>
 </figcaption>
@@ -39,7 +39,7 @@ from W3C’s public-html-ig-zh mailing list
 <figure>
 [[/images/Screenshot_2020-08-04_17-47-31.png|Screen shot showing experimental support for conversion from ISO Latin1–class character sets to UTF-8]]
 <figcaption>
-⯅ **Plain-text ISO-8859-15 article**
+⯅ <strong>Plain-text ISO-8859-15 article</strong>
 from fr.lettres.langue.francaise
 <p>
 </figcaption>
