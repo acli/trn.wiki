@@ -14,10 +14,11 @@ they have been disabled in the process of retrofitting it with UTF-8 support.
 In theory,
 on a modern system such as Linux
 it’s not difficult to make it support other character sets once it supports UTF-8;
-unfortunately, trn tries hard to run on ancient systems.
+unfortunately, trn tries hard to run on ancient systems,
+so you can’t really assume iconv exists.
 It doesn’t even use curses, just bare termcap/terminfo ²;
 it uses [a name I’ve never heard of](../issues/3) to refer to termcap and terminfo;
-the code is still written in K&R C, with *no enums*.
+the code is still written K&R tyle, with *no enums*.
 
 <figure>
 [[/images/Screenshot_2020-08-04_02-59-21.png|Screen shot showing UTF-8 is working in the article selector]]
