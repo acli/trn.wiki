@@ -1,6 +1,6 @@
 [utf.c](../blob/master/utf.c) and [utf.h](../blob/master/utf.h)
 are a newly written, unit-testable module created to implement logic related to UTF-8 handling.
-The interface should remain relatively stable even if other character sets are later supported.
+The module supports conversion from a small number of ISO-Latin1-class character sets to UTF-8.
 
 Unit tests for utf.c are in [tests/test_utf.c](../blob/master/tests/test_utf.c).
 
@@ -18,8 +18,41 @@ and therefore new functions need to be written.
 An unsigned long, to represent a Unicode code point
 
 ## Exported constants
+### CHARSET_ASCII
+An int representing the US-ASCII character set.
+
+### CHARSET_ISO8859_1
+An int representing the ISO 8859-1 (Latin1) character set.
+
+### CHARSET_ISO8859_15
+An int representing the ISO 8859-15 (Latin9) character set.
+
+### CHARSET_UNKNOWN
+An int representing an unknown character set.
+
+### CHARSET_UTF8
+An int representing the UTF-8 character set.
+
+### CHARSET_WINDOWS_1252
+An int representing the Windows-1252 character set.
+
 ### INVALID_CODE_POINT
 An all-1 bit pattern representing an invalid code point.
+
+### TAG_ASCII
+A short string representing the US-ASCII character set.
+
+### TAG_UTF8
+A short string representing the UTF-8 character set.
+
+### TAG_ISO8859_1
+A short string representing the Latin1 character set.
+
+### TAG_ISO8859_15
+A short string representing the Latin9 character set.
+
+### TAG_WINDOWS_1252
+A short string representing the Windos-1252 character set.
 
 ## Exported functions
 
@@ -54,6 +87,12 @@ Returns an int from 0 to 6.
 Returns the Unicode code point for the character at *s, as an unsigned long.
 Returns INVALID_CODE_POINT if s is NULL or if *s contains a bit pattern that’s invalid for UTF-8.
 
+### input_charset_name
+- const char *input_charset_name();
+
+Returns a short label representing the currently active input character set.
+Used in current_charsubst() in charsubst.c.
+
 ### insert_unicode_at
 - int insert_unicode_at(char *s, CODE_POINT c)
 - s: buffer to modify
@@ -66,8 +105,14 @@ Caller must ensure there is enough space for the worst-case of 6 bytes plus 1
 (6 for the character, 1 for the terminating '\0').
 This is used for implementing numerical character references.
 
+### output_charset_name
+- const char *output_charset_name();
+
+Returns a short label representing the currently active output character set.
+Used in current_charsubst() in charsubst.c.
+
 ### put_char_adv
-- int put_char_adv(char **sp, int_bool outputok)
+- int put_char_adv(char **sp, bool_int outputok)
 - sp: pointer to string to output
 - outputok: whether to actually output anything
 - returns: number of bytes written (or would have written)
@@ -94,6 +139,16 @@ s--;
 Note: The existing code often assumes counters and pointers are always incremented by one.
 Until these assumptions are completely rooted out,
 it is necessary to resort to kludges like the s-- in the example.
+
+### utf_init
+- int utf_init(const char *f, const char *t);
+- f: input character set
+- t: output character set (*must* be "utf-8")
+- returns: an int representing the active input character set
+
+Sets the input character set to _f_, if supported, and output character set to _t_, if supported.
+Returns an int representing the currently active input character set,
+which could correspond to either _f_ (if supported) or the previously active input character set.
 
 ### visual_length_of
 - int visual_length_of(const char *s)
