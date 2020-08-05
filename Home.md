@@ -1,4 +1,4 @@
-## UTF-8 patched Threaded Read News (trn)
+## UTF-8–patched Threaded Read News (trn)
 
 This is still a work-in-progress but I’m already using it to read.
 
