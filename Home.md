@@ -1,8 +1,15 @@
 ## UTF-8–patched Threaded Read News (trn)
 
-This is still a work-in-progress but I’m already using it to read.
+This is still a work-in-progress but I’m already using it to read news.
 
-Note that this patched version currently supports *only* UTF-8. Other character sets like ISO8859-1/15 are not yet supported so you will run into problems reading some articles in, for example, fr.*. On Linux it’s not difficult to make it support other character sets (once it’s made to support UTF-8) but unfortunately trn seems to have been written to run on systems where nothing is expected to be supported. (It’s not even using curses, just bare termcap/terminfo; the code is still written in K&R style C, with *no enums*.)
+Note that this patched version currently supports *only* UTF-8 output.
+Input in UTF-8, ISO-8859-1, ISO-8859-15, Windows-1252, and, of course, ASCII are supported.
+The original “character set” conversions (TeX, ISO-8859-1-to-ASCII) have been disabled
+while UTF-8 support is being retrofitted.
+
+On Linux it’s not difficult to make it support other character sets (once it’s made to support UTF-8)
+but unfortunately trn seems to have been written to be runnable on ancient systems:
+trn is not even using curses, just bare termcap/terminfo¹; the code is still written in K&R C, with *no enums*.
 
 <figure>
 [[/images/Screenshot_2020-08-04_02-59-21.png|Screen shot showing UTF-8 is working in the article selector]]
@@ -27,3 +34,8 @@ Note that this patched version currently supports *only* UTF-8. Other character 
 <p>
 </figcaption>
 </figure>
+
+--
+
+1. We could argue that bare termcap/terminfo is more accessible (in the sense that it plays nicer with accessibility software), though.
+
