@@ -6,10 +6,12 @@ and some fr.* groups (mostly UTF-8, some ISO-8859-15, a little Windows-1252).
 
 Note that this patched version supports *only* UTF-8 output.
 Input in UTF-8, ISO-8859-1, ISO-8859-15 and Windows-1252 are supported.
-The original “character set” conversions (TeX, ISO-8859-1-to-ASCII) assume most displays are ASCII;
+The original “character set” conversions (TeX, ISO-8859-1-to-ASCII) assume
+most displays are ASCII (or DBCS, for example, or some other character set that isn’t Latin1);
 they have been disabled in the process of retrofitting it with UTF-8 support.
 
-On Linux, in theory,
+In theory,
+on a modern system such as Linux
 it’s not difficult to make it support other character sets once it’s made to support UTF-8,
 but unfortunately trn seems to have been written to be runnable on ancient systems:
 trn is not even using curses, just bare termcap/terminfo¹;
