@@ -7,11 +7,12 @@ Trn’s HTML parser is a sloppy string replacement engine
 similar to what w3m does but generally even sloppier than w3m
 (though in some cases it tries harder).
 It makes no attempt to, for example,
-render alt text, detect decorative images,
-or convert HTML links to plain text
-(but on the other hand,
+render alt text or lay out tables;
+it does not detect decorative images
+or convert HTML links to plain text.
+But on the other hand,
 it tries to detect whether a BLOCKQUOTE
-should be rendered as an indent or as a USENET-style “>” attribution).
+should be rendered as an indent or as a USENET-style “>” attribution.
 
 Level 2 parsing state is controlled by a bitmask that does not nest,
 so while individual inner elements like TITLE or STYLE can be hidden,
