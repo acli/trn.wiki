@@ -1,17 +1,24 @@
+## A
+- article selector, [**display_subject**](rt-page.h#display_subject)
+  - author names in, [compress_from](rt-util.h#compress_from)
+
 ## C
-- CP1252, _see Windows-1252_
+- CP1252. _See_ Windows-1252
 
 ## H
-- [HTML](mime.h)
+- HTML, [mime.h](mime.h)
 
 ## I
-- ISO 8859-1, [handling](utf.h); [in the wild](Home)
-- ISO 8859-15, [handling](utf.h)
+- ISO 8859-1
+  - handling, [utf.h](utf.h)
+  - in the wild, [Home](Home)
+- ISO 8859-15
+  - handling, [utf.h](utf.h)
 
 ## U
 
-- [UTF-8](utf.h)
+- UTF-8, [utf.h](utf.h)
 
 ## W
-- [Windows-1252](utf.h)
+- Windows-1252, [utf.h](utf.h)
 
