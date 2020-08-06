@@ -13,26 +13,37 @@ Because UTF-8 is variable-width (and because eventually we’ll need to support 
 the byte and pointer manipulations needed to correctly process UTF-8 don’t nicely fit into macros
 and therefore new functions need to be written.
 
-## Exported typedefs
+## Exported types
 ### CODE_POINT
 An unsigned long, to represent a Unicode code point
 
 ## Exported constants
+### Numeric identifiers for supported character sets
 
-| Constant | Use
+| Constant | Meaning
 | -------- | ---
-| CHARSET_ASCII | An int representing the US-ASCII character set.
-| CHARSET_ISO8859_1 | An int representing the ISO 8859-1 (Latin1) character set.
-| CHARSET_ISO8859_15 | An int representing the ISO 8859-15 (Latin9) character set.
-| CHARSET_UNKNOWN | An int representing an unknown character set.
-| CHARSET_UTF8 | An int representing the UTF-8 character set.
-| CHARSET_WINDOWS_1252 | An int representing the Windows-1252 character set.
-| INVALID_CODE_POINT | An all-1 bit pattern representing an invalid code point.
-| TAG_ASCII | A short string representing the US-ASCII character set.
-| TAG_UTF8 | A short string representing the UTF-8 character set.
-| TAG_ISO8859_1 | A short string representing the Latin1 character set.
-| TAG_ISO8859_15 | A short string representing the Latin9 character set.
-| TAG_WINDOWS_1252 | A short string representing the Windos-1252 character set.
+| CHARSET_ASCII | The US-ASCII character set.
+| CHARSET_ISO8859_1 | The ISO 8859-1 (Latin1) character set.
+| CHARSET_ISO8859_15 | The ISO 8859-15 (Latin9) character set.
+| CHARSET_UNKNOWN | The unknown character set.
+| CHARSET_UTF8 | The UTF-8 character set.
+| CHARSET_WINDOWS_1252 | The Windows-1252 character set.
+
+### String labels for supported character sets
+
+| Constant | Meaning
+| -------- | ---
+| TAG_ASCII | The US-ASCII character set.
+| TAG_UTF8 | The UTF-8 character set.
+| TAG_ISO8859_1 | The Latin1 character set.
+| TAG_ISO8859_15 | The Latin9 character set.
+| TAG_WINDOWS_1252 | The Windos-1252 character set.
+
+### Others
+
+| Constant | Meaning
+| -------- | ---
+| INVALID_CODE_POINT | An invalid code point.
 
 ## Exported functions
 
