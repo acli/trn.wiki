@@ -14,7 +14,7 @@ But on the other hand,
 it tries to detect whether a BLOCKQUOTE
 should be rendered as an indent or as a USENET-style “>” attribution.
 
-Level 2 parsing state is controlled by a bitmask that does not nest,
+Level 2 scanning state is controlled by a bitmask that does not nest,
 so while individual inner elements like TITLE or STYLE can be hidden,
 you can’t mark HEAD as hidden because when TITLE or STYLE closes
 the hidden flag (HF_IN_HIDING) will be reset.
@@ -24,7 +24,7 @@ the hidden flag (HF_IN_HIDING) will be reset.
 | Type			| Meaning
 | ---------------------	| -------
 | struct hblk		| 
-| struct html_tags	| Descriptor for a supported HTML tag.
+| struct html_tags	| Descriptor for a handled HTML tag.
 | struct mimecap_entry	| 
 | struct mime_sect	| 
 
@@ -37,7 +37,7 @@ the hidden flag (HF_IN_HIDING) will be reset.
 | MSF_ALTERNATIVE	| 
 | MSF_ALTERNADONE	| 
 
-### Bitmasks for HTML parsing states
+### Bitmasks for HTML scanning states
 
 | Bitmask		| Meaning
 | ---------------------	| -------
@@ -145,8 +145,8 @@ Not sure how these are used.
 | mime_article		| MIME_SECT	| 
 | mimecap_list		| LIST*		| 
 | mime_getc_line	| char*		| 
-| mime_section		| MIME_SECT*	| Level 2 MIME parsing state. See HF_* constants above for the html field.
-| mime_state		| short		| Level 1 MIME parsing state. See *_MIME constants above.
+| mime_section		| MIME_SECT*	| Level 2 MIME scanning state. See HF_* constants above for the html field.
+| mime_state		| short		| Level 1 MIME scanning state. See *_MIME constants above.
 | multipart_separator	| char*		| Label to represent a MIME boundary in article display.
 | tagattr		| HTML_TAGS []	| The list of handled HTML tags. Must match TAG_* above.
 
