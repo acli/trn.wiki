@@ -5,6 +5,10 @@
 ## C
 - CP1252. _See_ Windows-1252
 
+## F
+- fitting copy,
+  - in article selector. _See_ article selector, author names in
+
 ## H
 - HTML, [mime.h](mime.h)
 
