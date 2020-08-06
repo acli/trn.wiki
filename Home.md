@@ -47,6 +47,7 @@ from fr.lettres.langue.francaise
 </figcaption>
 </figure>
 
+
 ------
 
 1. The likes of Big5, EUC-JP, Shift_JIS, etc.
