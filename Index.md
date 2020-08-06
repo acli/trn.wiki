@@ -10,10 +10,10 @@
 
 ## I
 - ISO 8859-1
-  - handling, [utf.h](utf.h)
+  - handling of, [utf.h](utf.h)
   - in the wild, [Home](Home)
 - ISO 8859-15
-  - handling, [utf.h](utf.h)
+  - handling of, [utf.h](utf.h)
 
 ## U
 
