@@ -131,7 +131,6 @@ Not sure how these are used.
 
 | Global variable	| Type		| Meaning
 | ---------------------	| ------------- | -------
-
 | auto_view_inline	| bool		| Whether trn should automatically decode inline attachments.
 | mime_article		| MIME_SECT	| 
 | mimecap_list		| LIST*		| 
