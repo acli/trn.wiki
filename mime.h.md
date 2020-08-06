@@ -14,6 +14,12 @@ But on the other hand,
 it tries to detect whether a BLOCKQUOTE
 should be rendered as an indent or as a USENET-style “>” attribution.
 
+HTML is handled by scanning, not parsing,
+and it’s not very meaningful to talk about supported or unsupported tags.
+A small number of tags are handled
+(either in the filter_html() main loop or in tag_action());
+unhandled tags are simply thrown out.
+
 Level 2 scanning state is controlled by a bitmask that does not nest,
 so while individual inner elements like TITLE or STYLE can be hidden,
 you can’t mark HEAD as hidden because when TITLE or STYLE closes
