@@ -1,6 +1,6 @@
 ## A
 - article selector, [**display_subject**](rt-page.h#display_subject)
-  - author names in, [compress_from](rt-util.h#compress_from)
+  - author names in, [compress_from](rt-util.h#compress_from), [compress_name](rt-util.h#compress_name)
 
 ## C
 - CP1252. _See_ Windows-1252
