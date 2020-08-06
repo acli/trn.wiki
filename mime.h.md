@@ -5,13 +5,18 @@ and the MIME-decoding aspect of non-ASCII text posts.
 
 Trn’s HTML parser is a sloppy string replacement engine
 similar to what w3m does but generally even sloppier than w3m
-(though in some cases it tries harder than w3m).
+(though in some cases it tries harder).
 It makes no attempt to, for example,
 render alt text, detect decorative images,
 or convert HTML links to plain text
 (but on the other hand,
 it tries to detect whether a BLOCKQUOTE
 should be rendered as an indent or as a USENET-style “>” attribution).
+
+Level 2 parsing state is controlled by a bitmask that does not nest,
+so while individual inner elements like TITLE or STYLE can be hidden,
+you can’t mark HEAD as hidden because when TITLE or STYLE closes
+the hidden flag (HF_IN_HIDING) will be reset.
 
 ## Exported types
 
