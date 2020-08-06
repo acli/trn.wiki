@@ -3,7 +3,7 @@ are an existing module to support what trn loosely calls “MIME”,
 which includes the handling of HTML posts
 and the MIME-decoding aspect of non-ASCII text posts.
 
-Trn’s HTML parser is a sloppy string replacement engine
+Trn’s HTML scanner is a sloppy string replacement engine
 similar to w3m’s but generally even sloppier
 (though in some cases it tries harder).
 It makes no attempt to, for example,
