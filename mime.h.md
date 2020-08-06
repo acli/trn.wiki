@@ -4,7 +4,7 @@ which includes the handling of HTML posts
 and the MIME-decoding aspect of non-ASCII text posts.
 
 Trn’s HTML parser is a sloppy string replacement engine
-similar to what w3m does but generally even sloppier than w3m
+similar to w3m’s but generally even sloppier
 (though in some cases it tries harder).
 It makes no attempt to, for example,
 render alt text or lay out tables;
@@ -111,7 +111,7 @@ These must match tagattr below.
 
 | Constant		| Meaning
 | ---------------------	| -------
-| NOT_MIME		| Either not a MIME post or a single-part non-HTML MIME post.
+| NOT_MIME		| Not a MIME post (cf. [is_mime](artstate.h#Global_variables)).
 | TEXT_MIME		| A text/plain attachment.
 | ISOTEXT_MIME		| A text/plain attachment in ISO-8859-1 (not used by the UTF-8 patch).
 | MESSAGE_MIME		| 
