@@ -135,10 +135,10 @@ Not sure how these are used.
 | mime_article		| MIME_SECT	| 
 | mimecap_list		| LIST*		| 
 | mime_getc_line	| char*		| 
-| mime_section		| MIME_SECT*	| 
-| mime_state		| short		| See *_MIME constants above.
+| mime_section		| MIME_SECT*	| Level 2 MIME parsing state. See HF_* constants above for the html field.
+| mime_state		| short		| Level 1 MIME parsing state. See *_MIME constants above.
 | multipart_separator	| char*		| Label to represent a MIME boundary in article display.
-| tagattr		| HTML_TAGS []	| The list of handled HTML tags (must match TAG_* above).
+| tagattr		| HTML_TAGS []	| The list of handled HTML tags. Must match TAG_* above.
 
 
 ## Exported functions and macros
