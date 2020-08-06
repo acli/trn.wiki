@@ -19,12 +19,6 @@
 - ISO 8859-15
   - handling of, [utf.h](utf.h)
 
-## N
-- nn, [Project whiteboard](Project-whiteboard)
-
-## T
-- tin, [Project whiteboard](Project-whiteboard)
-
 ## U
 
 - UTF-8, [utf.h](utf.h)
