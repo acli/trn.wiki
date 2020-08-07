@@ -21,16 +21,16 @@ it uses [a name I’ve never heard of](../issues/3) to refer to termcap and term
 the code is still written K&R style, with *no enums*.
 
 <figure>
-[[/images/Screenshot_2020-08-04_02-59-21.png|Screen shot showing UTF-8 is working in the article selector]]
+[[/images/Screenshot_2020-08-06_23-15-47.png|Screen shot showing UTF-8 is working in the subject column in the article selector]]
 <figcaption>
 ⯅ <strong>Article selector</strong>
-from a local newsgroup gated from number of mailing lists
+for a local newsgroup gated from number of mailing lists
 <p>
 </figcaption>
 </figure>
 
 <figure>
-[[/images/Screenshot_2020-08-04_03-00-49.png|Screen shot showing UTF-8 is working in a text/plain post]]
+[[/images/Screenshot_2020-08-06_23-16-22.png|Screen shot showing UTF-8 is working in a text/plain post]]
 <figcaption>
 ⯅ <strong>Plain-text UTF-8 article</strong>
 from W3C’s public-html-ig-zh mailing list
@@ -39,7 +39,16 @@ from W3C’s public-html-ig-zh mailing list
 </figure>
 
 <figure>
-[[/images/Screenshot_2020-08-04_17-47-31.png|Screen shot showing experimental support for conversion from ISO Latin1–class character sets to UTF-8]]
+[[/images/Screenshot_2020-08-06_23-21-37.png|Screen shot showing UTF-8 is working in the author column in the article selector]]
+<figcaption>
+⯅ <strong>Article selector</strong>
+for fr.lettres.langue.francaise
+<p>
+</figcaption>
+</figure>
+
+<figure>
+[[/images/Screenshot_2020-08-06_23-22-09.png|Screen shot showing experimental support for conversion from ISO Latin1–class character sets to UTF-8]]
 <figcaption>
 ⯅ <strong>Plain-text ISO-8859-15 article</strong>
 from fr.lettres.langue.francaise
