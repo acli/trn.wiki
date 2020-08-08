@@ -19,6 +19,9 @@
 - ISO 8859-15
   - handling of, [utf.h](utf.h)
 
+## R
+- rn-style group selector, [input_newsgroup](trn.h#input_newsgroup)
+
 ## U
 
 - UTF-8, [utf.h](utf.h)
