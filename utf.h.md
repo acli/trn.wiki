@@ -6,11 +6,13 @@ Unit tests for utf.c are in [tests/test_utf.c](../blob/master/tests/test_utf.c).
 
 ## Rationale
 Trn was originally written on the assumption that all characters are one-byte ASCII.
-This assumption leads to practices like clearing up “grey space” (control and 8-bit characters)
-which leads to the corruption of UTF-8.
+This assumption leads to practices like
+the copious use of the ++ operator to increment pointers by one byte,
+clearing up “grey space” (control and 8-bit characters)
+etc., all of which lead to the corruption of UTF-8.
 Adding support for UTF-8 thus involves finding places where this assumption is held.
 Because UTF-8 is variable-width (and because eventually we’ll need to support more character sets),
-the byte and pointer manipulations needed to correctly process UTF-8 don’t nicely fit into macros
+the byte and pointer manipulations needed to correctly process UTF-8 are too involved to nicely fit into macros
 and therefore new functions need to be written.
 
 ## Exported types
