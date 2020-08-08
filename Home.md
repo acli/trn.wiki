@@ -14,11 +14,12 @@ they have been disabled in the process of retrofitting it with UTF-8 support.
 In theory,
 on a modern system such as Linux
 it’s not difficult to make it support other character sets once it supports UTF-8;
-but trn should probably work on a sytem with no iconv.
+but trn should probably be made to work on a sytem with no iconv.
 For context,
-it doesn’t even use curses but bare termcap/terminfo ²,
-and calls it by [a name I’ve never heard of](../issues/3);
-the code is still written K&R style, with *no enums*.
+it doesn’t even use curses, but bare termcap/terminfo ²
+(and calls it by [a name I’ve never heard of](../issues/3));
+the code is still written K&R style;
+it does not even believe in enums.
 
 <figure>
 [[/images/Screenshot_2020-08-06_23-15-47.png|Screen shot showing UTF-8 is working in the subject column in the article selector]]
