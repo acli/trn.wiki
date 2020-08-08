@@ -27,7 +27,7 @@ An unsigned long, to represent a Unicode code point
 | CHARSET_ASCII | The US-ASCII character set.
 | CHARSET_ISO8859_1 | The ISO 8859-1 (Latin1) character set.
 | CHARSET_ISO8859_15 | The ISO 8859-15 (Latin9) character set.
-| CHARSET_UNKNOWN | The unknown character set.
+| CHARSET_UNKNOWN | An unknown character set.
 | CHARSET_UTF8 | The UTF-8 character set.
 | CHARSET_WINDOWS_1252 | The Windows-1252 character set.
 
