@@ -13,6 +13,8 @@ are trn’s main loops but how they interact with other modules exactly is unkno
 ### input_newsgroup
 - int input_newsgroup()
 
-Implements the original rn-style interface.
+Appears to implement the group selector interface.
+Both the original (rn-style) and new interfaces are implemented in the same function
+but it’s unclear what controls which interface is used.
 The purpose of the return value is unknown.
 
