@@ -9,6 +9,9 @@
 - fitting copy,
   - in article selector. _See_ article selector, author names in
 
+## G
+- group selector, [input_newsgroup](trn.h#input_newsgroup)
+
 ## H
 - HTML, [mime.h](mime.h)
 
@@ -18,9 +21,6 @@
   - in the wild, [Home](Home)
 - ISO 8859-15
   - handling of, [utf.h](utf.h)
-
-## R
-- rn-style group selector, [input_newsgroup](trn.h#input_newsgroup)
 
 ## U
 
