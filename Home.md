@@ -14,7 +14,7 @@ they have been disabled in the process of retrofitting it with UTF-8 support.
 In theory,
 on a modern system such as Linux
 it’s not difficult to make it support other character sets once it supports UTF-8;
-but trn should probably be made to work on a sytem with no iconv.
+but trn should probably be made to work on a system with no iconv.
 For context,
 it doesn’t even use curses, but bare termcap/terminfo ²
 (and calls it by [a name I’ve never heard of](../issues/3));
