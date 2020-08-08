@@ -22,6 +22,10 @@
 - ISO 8859-15
   - handling of, [utf.h](utf.h)
 
+## P
+
+- posting articles, [Pnews](Pnews)
+
 ## U
 
 - UTF-8, [utf.h](utf.h)
