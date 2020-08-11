@@ -28,4 +28,6 @@ Config files | badly documented | |
 6. Classic mojibake; often a few characters display correctly but the rest is garbage
 7. Worse than mojibake, it treats everything outside the ASCII printable range as control codes so everything except ASCII looks like garbage
 
-It looks like [Debian is sort of maintaining it](https://salsa.debian.org/debian/trn4) so it’s not completely dead. [Ubuntu’s copy of the Debian tarball](https://packages.ubuntu.com/eoan/trn4) shows they have incorporated 9 patches, one of which deal with the header MIME decoder (conflicts with mine) but none of which deals with UTF-8
+It looks like [Debian is sort of maintaining it](https://salsa.debian.org/debian/trn4) so it’s not completely dead. 
+[Ubuntu’s copy of the Debian tarball](https://packages.ubuntu.com/eoan/trn4) shows they have incorporated 9 patches, 
+one of which deals with the header MIME decoder (conflicts with mine) but none of which deals with UTF-8
