@@ -15,7 +15,7 @@ Option | trn | tin | nn
 ------ | --- | --- |------------
 Build experience | antiquated and hard to understand¹ | ok² | broken³ (has to be fixed by hand)
 First impression of UX | ok, bearable | extremely annoying and hard to use⁴ | ok, bearable
-MIME support | broken if not using NNTP⁵ | works but very annoying/unhelpful⁴ | ok, bearable
+MIME support | broken if not using NNTP⁵ | works but very annoying/unhelpful⁴ | non-existent
 Unicode support | broken⁶ | not sure because UX is too bad | completely broken⁷
 Help system | inaccurate info, bad UI | |
 Config files | badly documented | | 
