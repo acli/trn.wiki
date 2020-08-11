@@ -31,3 +31,24 @@ Config files | badly documented | |
 It looks like [Debian is sort of maintaining it](https://salsa.debian.org/debian/trn4) so it’s not completely dead. 
 [Ubuntu’s copy of the Debian tarball](https://packages.ubuntu.com/eoan/trn4) shows they have incorporated 9 patches, 
 one of which deals with the header MIME decoder (conflicts with mine) but none of which deals with UTF-8
+
+Pnews mime’ification strategy (?):
+
+- pass 1: scan article to see if *any* non-ascii characters are present
+  (This can be done because we know Pnews works from a file)
+  - look at the headers to see if Content-Type is present, remember this and what’s the charset
+- pass 2:
+  - (a) if everything is ascii and every line is 79 characters or shorter just cat the whole thing
+  - (b): if some non-ascii is present assume it's UTF-8 (until we can figure out how to do proper charset conversions)
+    - read one header at a time (catting all continuation lines)
+      - discard Mime-Version and Content-Transfer-Encoding
+      - QP/B64-encode anything that’s not ascii
+      - break lines at 79 character boundary.
+    - insert Mime-Version: 1.0
+    - insert Content-Transfer-Encoding: 8bit if all lines are 79 characters, Content-Transfer-Encoding: quoted-printable otherwise (?)
+    - insert Content-Type if not already present
+    - cat the separator line
+    - read body one line at a time
+      - QP-encode everything and break lines if we previously determined some line(s) are too long
+
+problem: i just learnt about the -j option. Pnews wouldn’t know if -j has been used.
