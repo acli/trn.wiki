@@ -31,10 +31,11 @@ for a local newsgroup gated from number of mailing lists
 </figure>
 
 <figure>
-[[/images/Screenshot_2020-08-06_23-16-22.png|Screen shot showing UTF-8 is working in a text/plain post]]
+[[/images/Screenshot_2020-08-11_20-45-34.png|Screen shot showing UTF-8 is working in a text/plain post]]
 <figcaption>
 ⯅ <strong>Plain-text UTF-8 article</strong>
 from W3C’s public-html-ig-zh mailing list
+– note correct line wrapping even though each double-width character is three bytes wide
 <p>
 </figcaption>
 </figure>
@@ -44,6 +45,7 @@ from W3C’s public-html-ig-zh mailing list
 <figcaption>
 ⯅ <strong>Article selector</strong>
 for fr.lettres.langue.francaise
+– note correct alignment of subject headings even though some author names contain non-ASCII characters
 <p>
 </figcaption>
 </figure>
