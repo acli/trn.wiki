@@ -52,3 +52,11 @@ Pnews mime’ification strategy (?):
       - QP-encode everything and break lines if we previously determined some line(s) are too long
 
 problem: i just learnt about the -j option. Pnews wouldn’t know if -j has been used.
+
+Notes:
+
+- according to [RFC 5536](https://tools.ietf.org/html/rfc5536)
+  - a valid header, excluding the final newline, cannot be longer than 998 octets
+  - RFC 2047 states that individual lines in any QP/B64-quoted header cannot be longer than 76 octets
+  - all USENET posts *must* comply with [RFC 2049](https://tools.ietf.org/html/rfc2049) so the Mime-Version header is now mandatory
+  - all USENET posts *must* comply with [RFC 2231](https://tools.ietf.org/html/rfc2231) which apparently means continuation lines are more complicated than commonly thought (*but* this is probably not important since I don’t think anyone is doing weird *0 *1 stuff)
