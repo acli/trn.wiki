@@ -25,10 +25,6 @@ so while individual inner elements like TITLE or STYLE can be hidden,
 you can’t mark HEAD as hidden because when TITLE or STYLE closes
 the hidden flag (HF_IN_HIDING) will be reset.
 
-mime_SetArticle re-sets is_mime when Content-Transfer-Encoding is 7bit or 8bit (e.g. CJK).
-I can’t see how this is justifiable given headers (esp. From and Subject) can still be QP-quoted,
-but for some reason this seems to be fine.
-
 ## Exported types
 
 | Type			| Meaning
@@ -179,8 +175,13 @@ so it’s not possible to handle alt texts, for example.
 
 ### mime_SetArticle
 - void mime_SetArticle()
+
 Set up mime_article structure based on article's headers.
 The function manipulates the global variables _htype_, _is_mime_ and _multimedia_mime_ directly.
+
+_mime_SetArticle_ re-sets _is_mime_ when Content-Transfer-Encoding is `7bit` or `8bit` (e.g. CJK).
+I can’t see how this is justifiable given headers (esp. From and Subject) can still be QP-quoted,
+but for some reason this seems to be fine.
 
 ## Important internal functions
 
