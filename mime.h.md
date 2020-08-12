@@ -160,10 +160,11 @@ Not sure how these are used.
 ## Exported functions and macros
 
 ### filter_html
-- int filter_html(char* t, char* f)
+- int _filter_html_(char* _t_, char* _f_)
 - _t_: pointer to “to” buffer
 - _f_: pointer to “from” buffer
 - Return value: purpose of the return value is unknown
+
 Converts the HTML post in _f_ into plain-text form and put it in _f_.
 Uses _tag_action_().
 
@@ -171,10 +172,10 @@ Note that the current code strips double and single quotes and looks at only the
 so it’s not possible to handle alt texts, for example.
 
 ### mimecap_ptr
-- mimecap_ptr(n)
+- _mimecap_ptr_(_n_)
 
 ### mime_SetArticle
-- void mime_SetArticle()
+- void _mime_SetArticle_()
 
 Set up mime_article structure based on article's headers.
 The function manipulates the global variables _htype_, _is_mime_ and _multimedia_mime_ directly.
@@ -186,7 +187,7 @@ but for some reason this seems to be fine.
 ## Important internal functions
 
 ### tag_action
-- static char* tag_action(char* t, char* word, bool_int opening_tag)
+- static char* _tag_action_(char* _t_, char* _word_, bool_int _opening_tag_)
 - _t_: pointer to “to” buffer
 - _word_: the first 31 characters inside the angle brackets
 - _opening_tag_: TRUE if we’re on an opening tag, FALSE if we’re on a closing tag
