@@ -21,25 +21,8 @@ Article display
 - finish_tree()
 - art.c:233, p bufptr gives 0x0 so investigate readartbuf
 
-MIME decoding
-- mime_SetArticle (in mime.c) re-sets is_mime when content-transfer-encoding is 7bit or 8bit (e.g. CJK). I can’t see how this is justifiable given headers (esp. From and Subject) can still be QP-quoted
-
 HTML decoding
-- mime.c
-- it’s really not decoding or parsing, just string replacement. Kind of like what w3c does but even more sloppy. We get garbage like this:
-
-.
-
-     Breakpoint 1, tag_action (t=0x6e4c18 "", word=0x68cb20 <tagword> "img style=display: block; margi", opening_tag=1) at mime.c:1384
-     1384                if ((cp = find_attr(word, "alt")) != NULL) {
-     (gdb) p cp
-     $1 = 0x68cb23 <tagword+3> " style=display: block; margi"
-     (gdb) p word
-     $2 = 0x68cb20 <tagword> "img style=display: block; margi"
-
-- most articles decode to some recognizable form, but some come out virtually blank, eg the stonehenge article
-- this failure appears to have something to do with either buffer size or trn’s line-oriented nature. when tags are jutted head to head with no intervening newlines, trn seems to be missing *a lot* of tags, probably because the tags got cut off by buffer boundaries so trn never sees the complete tags
-- trn removes double quotes somewhere in the code, so it’s not possible to detect alt="" or replace img tags with their alt texts
+- [mime.c](mime.h)
 
 Random notes
 - artsize = article size
