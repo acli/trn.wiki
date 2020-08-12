@@ -21,11 +21,19 @@ it doesn’t even use curses, but bare termcap/terminfo ³
 the code is still written K&R style;
 it does not even believe in enums.
 
+*Note:*
+I did this because I found reading mailing lists way too painful.
+I set up INN and tried three different newsreaders just to figure out
+a way to read all those mailing lists in a less painful way.
+When I got trn up I didn’t even know AIOE exists,
+and I found trn didn’t quite work because all those lists were in UTF-8.
+
 <figure>
 [[/images/Screenshot_2020-08-06_23-15-47.png|Screen shot showing UTF-8 is working in the subject column in the article selector]]
 <figcaption>
 ⯅ <strong>Article selector</strong>
 for a local newsgroup gated from number of mailing lists
+– note all the smileys in these English posts
 <p>
 </figcaption>
 </figure>
