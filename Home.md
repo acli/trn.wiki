@@ -6,9 +6,9 @@ and some fr.* groups (mostly UTF-8, some ISO-8859-15, a little Windows-1252 –
 very little if any ISO-8859-1 that I can see).
 
 This version supports *only* UTF-8 output,
-but supports posts in UTF-8, ISO-8859-1, ISO-8859-15 and Windows-1252.
+but supports posts in UTF-8, ISO-8859-1, ISO-8859-15 and Windows-1252.¹
 The original “character set” conversions (TeX, ISO-8859-1-to-ASCII) assume
-most displays are ASCII (or DBCS ¹, for example, or some other character set that isn’t Latin1);
+most displays are ASCII (or DBCS ², for example, or some other character set that isn’t Latin1);
 they have been disabled in the process of retrofitting it with UTF-8 support.
 
 In theory,
@@ -16,7 +16,7 @@ on a modern system such as Linux
 it’s not difficult to make it support other character sets once it supports UTF-8;
 but trn should probably be made to work on a system with no iconv.
 For context,
-it doesn’t even use curses, but bare termcap/terminfo ²
+it doesn’t even use curses, but bare termcap/terminfo ³
 (and calls it by [a name I’ve never heard of](../issues/3));
 the code is still written K&R style;
 it does not even believe in enums.
@@ -45,7 +45,7 @@ from W3C’s public-html-ig-zh mailing list
 <figcaption>
 ⯅ <strong>Article selector</strong>
 for fr.lettres.langue.francaise
-– note correct alignment of subject headings even though some author names contain non-ASCII characters
+– note correct alignment of subject headings even though some author names contain single-width non-ASCII characters that are two bytes wide
 <p>
 </figcaption>
 </figure>
@@ -62,6 +62,9 @@ from fr.lettres.langue.francaise
 
 ------
 
-1. The likes of Big5, EUC-JP, Shift_JIS, etc.
-2. We could argue that bare termcap/terminfo is more accessible (in the sense that it plays nicer with accessibility software), though.
+1. That is, everything needed to read fr.*.
+When I finally figure out if Chinese/Japanese groups still exist
+I might find more urgency to support other character sets.
+2. The likes of Big5, EUC-JP, Shift_JIS, etc.
+3. We could argue that bare termcap/terminfo is more accessible (in the sense that it plays nicer with accessibility software), though.
 
