@@ -63,7 +63,7 @@ for fr.lettres.langue.francaise
 <figcaption>
 ⯅ <strong>Plain-text ISO-8859-15 article</strong>
 from fr.lettres.langue.francaise
-– note indicator on bottom left showing a conversion has been performed
+– note indicator at bottom left showing a conversion has been performed
 <p>
 </figcaption>
 </figure>
