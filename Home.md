@@ -32,8 +32,8 @@ and I found trn didn’t quite work because all those lists were in UTF-8.
 [[/images/Screenshot_2020-08-06_23-15-47.png|Screen shot showing UTF-8 is working in the subject column in the article selector]]
 <figcaption>
 ⯅ <strong>Article selector</strong>
-for a local newsgroup gated from number of mailing lists
-– note all the smileys in these English posts
+for a local newsgroup gated from number of mailing lists.
+Even posts that are in English have smileys.
 <p>
 </figcaption>
 </figure>
@@ -42,8 +42,8 @@ for a local newsgroup gated from number of mailing lists
 [[/images/Screenshot_2020-08-11_20-45-34.png|Screen shot showing UTF-8 is working in a text/plain post]]
 <figcaption>
 ⯅ <strong>Plain-text UTF-8 article</strong>
-from W3C’s public-html-ig-zh mailing list
-– note correct line wrapping even though each double-width character is three bytes wide
+from W3C’s public-html-ig-zh mailing list.
+Lines are wrapping correctly even for double-width characters that are three bytes wide.
 <p>
 </figcaption>
 </figure>
@@ -52,8 +52,8 @@ from W3C’s public-html-ig-zh mailing list
 [[/images/Screenshot_2020-08-06_23-21-37.png|Screen shot showing UTF-8 is working in the author column in the article selector]]
 <figcaption>
 ⯅ <strong>Article selector</strong>
-for fr.lettres.langue.francaise
-– note correct alignment of subject headings even though some author names contain single-width non-ASCII characters that are two bytes wide
+for fr.lettres.langue.francaise.
+Subject headings align even though some author names contain single-width non-ASCII characters that are two bytes wide.
 <p>
 </figcaption>
 </figure>
@@ -62,8 +62,8 @@ for fr.lettres.langue.francaise
 [[/images/Screenshot_2020-08-06_23-22-09.png|Screen shot showing experimental support for conversion from ISO Latin1–class character sets to UTF-8]]
 <figcaption>
 ⯅ <strong>Plain-text ISO-8859-15 article</strong>
-from fr.lettres.langue.francaise
-– note indicator at bottom left showing a conversion has been performed
+from fr.lettres.langue.francaise.
+Indicator at bottom left shows a conversion has been performed.
 <p>
 </figcaption>
 </figure>
